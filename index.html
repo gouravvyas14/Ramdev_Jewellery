@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ramdev Jewellers - Premium and sleek jewelry collection. Timeless elegance crafted just for you.">
+    <title>Ramdev Jewellers | Timeless Elegance</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="loader-logo">Ramdev Jewellers</div>
+        <div class="loader-line"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Ramdev Jewellers</a>
+            <div class="nav-links" id="nav-links">
+                <a href="#home">Home</a>
+                <a href="#collections">Collections</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="close-btn" id="close-btn"><i class="fas fa-times"></i></div>
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#collections" class="mobile-link">Collections</a>
+        <a href="#about" class="mobile-link">About Us</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-content reveal-up">
+            <span class="subtitle">Welcome to</span>
+            <h1 class="title">Ramdev Jewellers</h1>
+            <p class="description">Discover our exquisite collection of timeless jewelry crafted with passion and precision. Elevate your elegance with our premium designs.</p>
+            <div class="hero-buttons">
+                <a href="#collections" class="btn btn-primary">Explore Collection</a>
+                <a href="https://wa.me/919685533548" target="_blank" class="btn btn-outline"><i class="fab fa-whatsapp"></i> Chat with us</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Collections Section -->
+    <section class="collections section" id="collections">
+        <div class="section-header reveal-up">
+            <span class="section-subtitle">Our Masterpieces</span>
+            <h2 class="section-title">Curated Collections</h2>
+            <div class="section-divider"></div>
+        </div>
+        
+        <div class="collection-grid">
+            <div class="collection-card reveal-up">
+                <div class="card-image-wrapper">
+                    <img src="assets/bridal_jewelry.png" alt="Bridal Collection" class="card-image" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <h3>Bridal Collection</h3>
+                    <p>Traditional Indian bridal sets for your special day.</p>
+                    <a href="#inquiry" class="link-btn inquire-btn" data-category="Bridal Collection">Inquire Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="collection-card reveal-up" style="transition-delay: 0.1s;">
+                <div class="card-image-wrapper">
+                    <img src="assets/ring_jewelry.png" alt="Diamond Rings" class="card-image" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <h3>Diamond Rings</h3>
+                    <p>Elegant and timeless rings for unforgettable moments.</p>
+                    <a href="#inquiry" class="link-btn inquire-btn" data-category="Diamond Rings">Inquire Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="collection-card reveal-up" style="transition-delay: 0.2s;">
+                <div class="card-image-wrapper">
+                    <img src="assets/earrings_jewelry.png" alt="Elegant Earrings" class="card-image" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <h3>Elegant Earrings</h3>
+                    <p>Graceful gold and diamond earrings for every occasion.</p>
+                    <a href="#inquiry" class="link-btn inquire-btn" data-category="Elegant Earrings">Inquire Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="about-container reveal-up">
+            <div class="about-text">
+                <span class="section-subtitle">Our Heritage</span>
+                <h2 class="section-title">Crafting Perfection Since Inception</h2>
+                <div class="section-divider-left"></div>
+                <p>At Ramdev Jewellers, we believe that every piece of jewelry tells a story. Our expert artisans blend traditional techniques with modern aesthetics to create masterpieces that endure for generations.</p>
+                <p>From sourcing the finest diamonds and purest gold to meticulous crafting, we ensure perfection at every step. Experience luxury, trust, and elegance with us.</p>
+            </div>
+            <div class="about-stats">
+                <div class="stat-box">
+                    <h3 class="stat-number">100%</h3>
+                    <p>Certified Authenticity</p>
+                </div>
+                <div class="stat-box">
+                    <h3 class="stat-number">5k+</h3>
+                    <p>Happy Customers</p>
+                </div>
+                <div class="stat-box">
+                    <h3 class="stat-number">Premium</h3>
+                    <p>Quality Materials</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inquiry Form Section -->
+    <section class="inquiry section" id="inquiry">
+        <div class="section-header reveal-up">
+            <span class="section-subtitle">Interested?</span>
+            <h2 class="section-title">Send an Inquiry</h2>
+            <div class="section-divider"></div>
+        </div>
+        <div class="inquiry-container reveal-up">
+            <form id="inquiryForm" class="inquiry-form">
+                <div class="form-group">
+                    <label for="name">Name *</label>
+                    <input type="text" id="name" name="name" required placeholder="Your full name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email (Optional)</label>
+                    <input type="email" id="email" name="email" placeholder="Your email address">
+                </div>
+                <div class="form-group">
+                    <label for="category">Category *</label>
+                    <select id="category" name="category" required>
+                        <option value="">Select a category</option>
+                        <option value="Bridal Collection">Bridal Collection</option>
+                        <option value="Diamond Rings">Diamond Rings</option>
+                        <option value="Elegant Earrings">Elegant Earrings</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message (Optional)</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Any specific requirements?"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary w-full" style="padding: 15px;">Send via WhatsApp <i class="fab fa-whatsapp"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact & Map Section -->
+    <section class="contact section" id="contact">
+        <div class="section-header reveal-up">
+            <span class="section-subtitle">Visit Us</span>
+            <h2 class="section-title">Get in Touch</h2>
+            <div class="section-divider"></div>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-info reveal-up">
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div>
+                        <h4>Our Store</h4>
+                        <p>Ramdev Jewellers, Main Market,<br>Madhya Pradesh, India</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                    <div>
+                        <h4>Call Us</h4>
+                        <p>+91 96855 33548</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="fab fa-whatsapp"></i></div>
+                    <div>
+                        <h4>WhatsApp</h4>
+                        <p>+91 96855 33548</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="far fa-clock"></i></div>
+                    <div>
+                        <h4>Opening Hours</h4>
+                        <p>Mon - Sun: 10:30 AM - 8:30 PM</p>
+                    </div>
+                </div>
+                <div class="contact-cta">
+                    <a href="https://wa.me/919685533548" target="_blank" class="btn btn-primary w-full text-center">Message on WhatsApp</a>
+                </div>
+            </div>
+            
+            <div class="map-container reveal-up" style="transition-delay: 0.1s;">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3680.123456789012!2d75.8577258!3d22.7195687!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fcad1b410bbf%3A0x96e48509c62c8f8e!2sSarafa%20Bazaar%2C%20Indore%2C%20Madhya%20Pradesh!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>Ramdev Jewellers</h2>
+                <p>Crafting timeless elegance and premium jewelry that celebrates your most precious moments.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#collections">Collections</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-social">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Ramdev Jewellers. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919685533548" target="_blank" class="floating-whatsapp" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Script -->
+    <script src="app.js"></script>
+</body>
+</html>
